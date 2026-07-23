@@ -1,0 +1,127 @@
+body{
+    background-color: rgb(253, 236, 214);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 0%;
+}
+
+.nav{
+    background-color: rgb(215, 182, 109);
+    padding: 10px;
+    text-align: left;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(251, 242, 228);
+    padding: 10px;
+    transition: color 0.3s;
+}
+
+a:hover{
+    color: rgb(130, 90, 34);
+}
+
+.titulo{
+    font-size: 45px;
+    margin-top: 40px;
+}
+
+h4{
+    text-align: justify;
+    margin-left: 400px;
+    margin-top: 30px;
+    margin-bottom: 0%;
+}
+
+.texto{
+    text-align: justify;
+    margin-left: 400px;
+}
+
+h1{
+    margin-top: 40px;
+}
+
+.css{
+    display: flex;
+    align-items: center; 
+    gap: 30px; 
+    margin-left: 400px;
+    margin-right: 250px;
+}
+
+.texto{
+    text-align: justify;
+    max-width: 600px;
+    margin: 0;
+}
+
+.css img{
+    width: 120px;
+}
+
+.p{
+    text-align: justify;
+}
+
+.conceitos p{
+    text-align: justify;
+    margin-left: 400px;
+    margin-right: 250px;
+}
+
+.Texto{
+    color: #f00000;
+}
+
+.t1{
+    text-align: justify;
+    margin-left: 400px;
+    margin-right: 250px;
+    color: blueviolet;
+}
+
+#exemplo-id{
+    text-align: justify;
+    margin-left: 400px;
+    margin-right: 250px;
+    color: #800080;
+}
+
+#t1{
+    text-align: justify;
+    margin-left: 400px;
+    margin-right: 250px;
+    color: #800080;
+}
+
+.botao{
+    background-color: rgb(215, 182, 109);
+    color: rgb(251, 242, 228);
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-block-end: 20px;
+    margin-top: 20px;
+    margin-top: 40px;
+}
+
+.botao:hover{
+    background-color: rgb(130, 90, 34);
+}
+
+.destaque {
+    background-color: rgb(49, 44, 113);
+    color: rgb(169, 169, 220);
+    padding: 10px;
+    margin: 20px;
+}
+
+#especial {
+    background-color: rgb(6, 63, 9);
+    color: rgb(149, 220, 155);
+    padding: 10px;
+    margin: 20px;
+}
